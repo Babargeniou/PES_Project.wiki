@@ -28,8 +28,7 @@ Please do not change the sketch. If you have improvements, add your improved ske
 // i2c_scanner
 //
 #include <Wire.h>
- 
- 
+  
 void setup()
 {
   Wire.begin();
@@ -74,6 +73,7 @@ void loop()
       Serial.println(address,HEX);
     }    
   }
+
   if (nDevices == 0)
     Serial.println("No I2C devices found\n");
   else
